@@ -82,6 +82,20 @@ jobs:
           echo "===== DIST 파일 ====="
           find dist -maxdepth 2 -type f | sort
 
+      # Publish the canonical public homepage and preserve root assets and AI office.
+      - name: 공개 홈페이지 및 운영 파일 통합
+        run: |
+          cp ../index.html dist/index.html
+          cp ../CNAME dist/CNAME
+          cp ../.nojekyll dist/.nojekyll
+          cp ../404.html dist/404.html
+          cp ../ai-office.html dist/ai-office.html
+          mkdir -p dist/images dist/ai-office
+          cp -a ../images/. dist/images/
+          cp -a ../ai-office/. dist/ai-office/
+          cmp ../index.html dist/index.html
+          grep -Fq 'Business section: bright editorial cards' dist/index.html
+
       # 8. GitHub Pages 설정
       - name: GitHub Pages 설정
         uses: actions/configure-pages@v5
