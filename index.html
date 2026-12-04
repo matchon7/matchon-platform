@@ -51,6 +51,11 @@ body{background:#fff}.top{background:#70263d;color:#fff}.top b,.top span{color:#
 .consultation-shortcuts .btn{padding:10px 14px}
 .consultation-shortcuts [aria-pressed="true"]{outline:2px solid currentColor;outline-offset:2px}
 @media(max-width:640px){.omogari-card{grid-template-columns:minmax(0,1fr)}.omogari-visual img{max-height:265px}}
+.partner-photo-card .partner-photo{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:var(--photo-position);background:var(--brand-bg)}
+.partner-photo-card#byeolnan-pocha .partner-photo{object-fit:contain}
+.partner-photo-card{display:flex;flex-direction:column}
+.partner-photo-card .brand-body{display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.partner-photo-card .consultation-shortcuts{margin-top:auto;padding-top:8px}
 </style></head><body>
 <div class="top"><div class="container"><b>MATCHON</b><span>FRANCHISE MATCHING & PARTNERSHIP</span></div></div>
 <header><div class="container nav"><a class="logo" href="#top" aria-label="매치온 홈"><img class="matchon-logo" src="/images/matchon-logo.jpg" alt="MATCHON 매치온 프랜차이즈 매칭 &amp; 파트너십"></a><nav><a href="#vision">COMPANY</a><a href="#about">ABOUT</a><a href="#business">BUSINESS</a><a href="#street-feature">별스트리트</a><a href="#brands">매치온 협력브랜드</a><a href="#byeol">BYEOL</a><a href="#process">START-UP</a><a class="navcta" href="#contact">상담문의</a></nav><button class="hamb" onclick="menu()">☰</button></div></header>
@@ -72,7 +77,41 @@ body{background:#fff}.top{background:#70263d;color:#fff}.top b,.top span{color:#
     </div>
   </div>
   <figure class="omogari-visual"><img src="/images/omogari-kimchi.webp" alt="오모가리글로벌 제공 왕의김치 제품 이미지" width="706" height="960" loading="lazy" decoding="async"></figure>
-</article></div><div class="street-gallery"><div class="kicker">STREET FOOD INSPIRATION</div><h3>별스트리트 메뉴 콘셉트</h3><div class="street-photos"><figure><img src="https://raw.githubusercontent.com/matchon7/matchon-platform/main/matchon-platform-complete/public/images/byeol-menu/street-food.webp" alt="분식 메뉴 참고 이미지" loading="lazy"><figcaption>분식</figcaption></figure><figure><img src="https://raw.githubusercontent.com/matchon7/matchon-platform/main/matchon-platform-complete/public/images/byeol-menu/rice-bowl.webp" alt="밥류 메뉴 참고 이미지" loading="lazy"><figcaption>밥류</figcaption></figure><figure><img src="https://raw.githubusercontent.com/matchon7/matchon-platform/main/matchon-platform-complete/public/images/byeol-menu/side-rice-balls.webp" alt="사이드 메뉴 참고 이미지" loading="lazy"><figcaption>사이드</figcaption></figure></div><p class="note">기존 별국수 메뉴 참고 이미지로 구성한 콘셉트 예시이며, 별스트리트 실제 판매 메뉴 사진은 아닙니다.</p></div></div></section>
+</article>
+<article class="partner-photo-card" id="grotta-pimac" style="--brand-bg:#263d34;--brand-fg:#fff4de;--photo-position:50% 40%">
+  <div class="brand-banner"><small>GROTTA PIMAC</small><h3>그로타피맥</h3></div>
+  <img class="partner-photo" src="/images/grotta-pimac.webp" alt="그로타피맥 매장 외관" width="1050" height="1400" loading="lazy" decoding="async">
+  <div class="brand-body">
+    <p>피자·파스타와 생맥주를 함께 즐기는 캐주얼 다이닝 브랜드입니다.</p>
+    <div class="consultation-shortcuts">
+      <button class="btn primary" type="button" data-inquiry="예비창업 · 가맹 상담" data-brand="그로타피맥">창업 상담</button>
+      <a class="btn light" href="mailto:matchon7@daum.net?subject=%5B%EB%A7%A4%EC%B9%98%EC%98%A8%20%EC%83%81%EB%8B%B4%5D%20%EA%B7%B8%EB%A1%9C%ED%83%80%ED%94%BC%EB%A7%A5%20%EC%B0%BD%EC%97%85%20%EB%AC%B8%EC%9D%98&amp;body=%EA%B4%80%EC%8B%AC%20%EB%B8%8C%EB%9E%9C%EB%93%9C%3A%20%EA%B7%B8%EB%A1%9C%ED%83%80%ED%94%BC%EB%A7%A5%0D%0A%EC%84%B1%ED%95%A8%3A%0D%0A%EC%97%B0%EB%9D%BD%EC%B2%98%3A%0D%0A%ED%9D%AC%EB%A7%9D%20%EC%A7%80%EC%97%AD%3A%0D%0A%EB%AC%B8%EC%9D%98%20%EB%82%B4%EC%9A%A9%3A%0D%0A">이메일 문의</a>
+    </div>
+  </div>
+</article>
+<article class="partner-photo-card" id="byeolnan-pocha" style="--brand-bg:#631c1a;--brand-fg:#fff4de;--photo-position:50% 50%">
+  <div class="brand-banner"><small>BYEOLNAN POCHA</small><h3>별난포차</h3></div>
+  <img class="partner-photo" src="/images/byeolnan-pocha.webp" alt="별난포차 매장 디자인 및 브랜드 콘셉트" width="1672" height="941" loading="lazy" decoding="async">
+  <div class="brand-body">
+    <p>포차 안주와 국물요리를 즐기는 모던 뉴트로 포차입니다.</p>
+    <div class="consultation-shortcuts">
+      <button class="btn primary" type="button" data-inquiry="예비창업 · 가맹 상담" data-brand="별난포차">창업 상담</button>
+      <a class="btn light" href="mailto:matchon7@daum.net?subject=%5B%EB%A7%A4%EC%B9%98%EC%98%A8%20%EC%83%81%EB%8B%B4%5D%20%EB%B3%84%EB%82%9C%ED%8F%AC%EC%B0%A8%20%EC%B0%BD%EC%97%85%20%EB%AC%B8%EC%9D%98&amp;body=%EA%B4%80%EC%8B%AC%20%EB%B8%8C%EB%9E%9C%EB%93%9C%3A%20%EB%B3%84%EB%82%9C%ED%8F%AC%EC%B0%A8%0D%0A%EC%84%B1%ED%95%A8%3A%0D%0A%EC%97%B0%EB%9D%BD%EC%B2%98%3A%0D%0A%ED%9D%AC%EB%A7%9D%20%EC%A7%80%EC%97%AD%3A%0D%0A%EB%AC%B8%EC%9D%98%20%EB%82%B4%EC%9A%A9%3A%0D%0A">이메일 문의</a>
+    </div>
+  </div>
+</article>
+<article class="partner-photo-card" id="seoul-gimbap" style="--brand-bg:#7b231e;--brand-fg:#fff4de;--photo-position:50% 34%">
+  <div class="brand-banner"><small>SEOUL GIMBAP</small><h3>서울김밥</h3></div>
+  <img class="partner-photo" src="/images/seoul-gimbap.webp" alt="서울김밥 매장 외관 콘셉트" width="1086" height="1448" loading="lazy" decoding="async">
+  <div class="brand-body">
+    <p>묵은지김밥을 중심으로 분식과 식사 메뉴를 선보이는 김밥 브랜드입니다.</p>
+    <div class="consultation-shortcuts">
+      <button class="btn primary" type="button" data-inquiry="예비창업 · 가맹 상담" data-brand="서울김밥">창업 상담</button>
+      <a class="btn light" href="mailto:matchon7@daum.net?subject=%5B%EB%A7%A4%EC%B9%98%EC%98%A8%20%EC%83%81%EB%8B%B4%5D%20%EC%84%9C%EC%9A%B8%EA%B9%80%EB%B0%A5%20%EC%B0%BD%EC%97%85%20%EB%AC%B8%EC%9D%98&amp;body=%EA%B4%80%EC%8B%AC%20%EB%B8%8C%EB%9E%9C%EB%93%9C%3A%20%EC%84%9C%EC%9A%B8%EA%B9%80%EB%B0%A5%0D%0A%EC%84%B1%ED%95%A8%3A%0D%0A%EC%97%B0%EB%9D%BD%EC%B2%98%3A%0D%0A%ED%9D%AC%EB%A7%9D%20%EC%A7%80%EC%97%AD%3A%0D%0A%EB%AC%B8%EC%9D%98%20%EB%82%B4%EC%9A%A9%3A%0D%0A">이메일 문의</a>
+    </div>
+  </div>
+</article>
+</div><div class="street-gallery"><div class="kicker">STREET FOOD INSPIRATION</div><h3>별스트리트 메뉴 콘셉트</h3><div class="street-photos"><figure><img src="https://raw.githubusercontent.com/matchon7/matchon-platform/main/matchon-platform-complete/public/images/byeol-menu/street-food.webp" alt="분식 메뉴 참고 이미지" loading="lazy"><figcaption>분식</figcaption></figure><figure><img src="https://raw.githubusercontent.com/matchon7/matchon-platform/main/matchon-platform-complete/public/images/byeol-menu/rice-bowl.webp" alt="밥류 메뉴 참고 이미지" loading="lazy"><figcaption>밥류</figcaption></figure><figure><img src="https://raw.githubusercontent.com/matchon7/matchon-platform/main/matchon-platform-complete/public/images/byeol-menu/side-rice-balls.webp" alt="사이드 메뉴 참고 이미지" loading="lazy"><figcaption>사이드</figcaption></figure></div><p class="note">기존 별국수 메뉴 참고 이미지로 구성한 콘셉트 예시이며, 별스트리트 실제 판매 메뉴 사진은 아닙니다.</p></div></div></section>
 <section id="byeol"><div class="container"><div class="head"><div><div class="kicker">BYEOL GUKSU</div><h2>별국수 브랜드 정보</h2></div><p>아래 내용은 상담을 위한 참고 정보입니다. 실제 계약·견적·운영 조건은 본사와 현장 확인을 기준으로 합니다.</p></div><div class="intro"><div><h3>상권에 맞추고, 매장에 맞춰 성장하는 K-누들</h3><p>로드숍, 대형마트, 백화점, 쇼핑몰, 푸드코트, 휴게소, 공항 등 다양한 점포 형태를 검토할 수 있는 유연한 운영 구조를 지향합니다.</p></div><div><h3>운영 지원</h3><p>매장 앱, NFC 호출, 디지털 메뉴, 레시피 관리, 물류, SNS·지역광고 등 기존 안내자료에 포함된 지원 항목을 바탕으로 상담합니다.</p></div></div><div class="menus"><div class="menubox"><strong>면류</strong><ul><li>별소면</li><li>고기별소면</li><li>어묵별국수</li><li>얼큰어묵별국수</li><li>비빔별국수</li><li>비빔고기별국수</li><li>콩국수</li></ul></div><div class="menubox"><strong>별 시리즈</strong><ul><li>별짜장</li><li>고기별짜장</li><li>고기별짬뽕</li><li>시원별국수</li><li>세트 메뉴</li></ul></div><div class="menubox"><strong>분식·사이드</strong><ul><li>꼬마김밥</li><li>떡볶이</li><li>어묵·볶음어묵</li><li>왕만두·찐만두</li><li>공갈만두</li><li>모듬튀김·닭강정</li></ul></div><div class="menubox"><strong>밥류·기타</strong><ul><li>규동·덮밥</li><li>컵밥</li><li>김치볶음밥</li><li>짜장밥</li><li>돈가스</li><li>음료·디저트</li></ul></div></div><div class="costs"><div class="cost"><span>가맹비 · 참고</span><b>500만원</b></div><div class="cost"><span>교육비 · 참고</span><b>300만원</b></div><div class="cost"><span>보증금 · 참고</span><b>300만원</b></div><div class="cost"><span>로열티 · 참고</span><b>매출 2%</b></div></div><p class="note">※ 기존 제공 안내자료 기준의 참고 수치이며, 계약·견적·인테리어·주방설비·로열티 등 실제 조건은 본사 확인 및 현장 조건에 따라 달라질 수 있습니다.</p></div></section>
 <section id="process" class="process"><div class="container"><div class="head"><div><div class="kicker">START-UP</div><h2>창업 상담 프로세스</h2></div><p>상담에서 매칭, 현장 검토, 오픈 준비까지 단계별로 연결합니다.</p></div><div class="steps"><article class="step"><div class="stepno">STEP 01</div><h3>상담</h3><p>희망 업종·지역·예산·점포 조건을 확인합니다.</p></article><article class="step"><div class="stepno">STEP 02</div><h3>브랜드 매칭</h3><p>조건에 맞는 브랜드와 사업모델을 검토합니다.</p></article><article class="step"><div class="stepno">STEP 03</div><h3>상권·현장 검토</h3><p>매장 조건과 예상 운영 가능성을 함께 확인합니다.</p></article><article class="step"><div class="stepno">STEP 04</div><h3>가맹·오픈 준비</h3><p>계약 이후 교육·공사·물류 등 오픈 절차를 연결합니다.</p></article></div></div></section>
 <section class="cta"><div class="container"><div><div class="tag">LET'S MATCH</div><h2>좋은 연결은 좋은 사업을 만듭니다.</h2><p>가맹본사 · 예비창업자 · 점포 · 협력 파트너와 상담합니다.</p></div><a class="btn goldbtn" href="tel:01063024736">전화 상담 010-6302-4736 →</a></div></section>
@@ -99,6 +138,6 @@ document.querySelectorAll('[data-inquiry]').forEach(button => button.addEventLis
   syncInquiryShortcuts();
   if (!inquiryForm.contains(button)) document.getElementById('contact').scrollIntoView({behavior:'smooth'});
 }));
-document.getElementById('inquiryForm').addEventListener('submit',async event=>{event.preventDefault();const form=event.currentTarget;const status=document.getElementById('formStatus');const submit=form.querySelector('button[type="submit"]');const values=Object.fromEntries(new FormData(form).entries());if(values.website){status.textContent='전송을 확인할 수 없습니다. 다시 시도해 주세요.';return;}const payload={...values,_subject:`[매치온 상담] ${values.consultationType} · ${values.company||values.name}`,_template:'table',_replyto:values.email||'',_url:window.location.href,_honey:values.website||''};delete payload.website;submit.disabled=true;status.className='form-status';status.textContent='상담 내용을 전송하고 있습니다…';try{const response=await fetch(`https://formsubmit.co/ajax/${EMAIL}`,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)});const result=await response.json().catch(()=>({}));if(!response.ok||result.success===false)throw new Error(result.message||result.error||'전송 중 문제가 발생했습니다. 잠시 후 다시 시도해 주세요.');form.reset();syncInquiryShortcuts();status.className='form-status success';status.textContent='상담이 접수되었습니다. 담당자가 확인 후 연락드리겠습니다.';}catch(error){status.className='form-status error';status.textContent=error.message||'전송하지 못했습니다. matchon7@daum.net으로 문의해 주세요.';}finally{submit.disabled=false;}});
+document.getElementById('inquiryForm').addEventListener('submit',async event=>{event.preventDefault();const form=event.currentTarget;const status=document.getElementById('formStatus');const submit=form.querySelector('button[type="submit"]');const values=Object.fromEntries(new FormData(form).entries());if(values.website){status.textContent='전송을 확인할 수 없습니다. 다시 시도해 주세요.';return;}const payload={...values,_subject:`[매치온 상담] ${values.consultationType}${values.interest?.trim() ? ` · ${values.interest.trim()}` : ""} · ${values.company||values.name}`,_template:'table',_replyto:values.email||'',_url:window.location.href,_honey:values.website||''};delete payload.website;submit.disabled=true;status.className='form-status';status.textContent='상담 내용을 전송하고 있습니다…';try{const response=await fetch(`https://formsubmit.co/ajax/${EMAIL}`,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)});const result=await response.json().catch(()=>({}));if(!response.ok||result.success===false)throw new Error(result.message||result.error||'전송 중 문제가 발생했습니다. 잠시 후 다시 시도해 주세요.');form.reset();syncInquiryShortcuts();status.className='form-status success';status.textContent='상담이 접수되었습니다. 담당자가 확인 후 연락드리겠습니다.';}catch(error){status.className='form-status error';status.textContent=error.message||'전송하지 못했습니다. matchon7@daum.net으로 문의해 주세요.';}finally{submit.disabled=false;}});
 </script></body></html>
 
