@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import ByeolGuksu from "./pages/ByeolGuksu";
 
 const EMAIL = "matchon7@daum.net";
-const CONSULTATION_ENDPOINT = `https://formsubmit.co/ajax/${EMAIL}`;
+const CONSULTATION_ENDPOINT = "/api/inquiries";
 
 const consultationTypes = [
   "가맹본사 · 브랜드 확장",
@@ -175,15 +175,7 @@ function Home() {
 
     setSending(true);
 
-    const payload = {
-      ...data,
-      _subject: `[매치온 상담] ${data.consultationType} · ${data.company || data.name}`,
-      _template: "table",
-      _replyto: data.email || undefined,
-      _url: window.location.href,
-      _honey: data.website || "",
-    };
-    delete payload.website;
+    const payload = { ...data, source: "matchon", requestId: crypto.randomUUID() };
 
     try {
       const response = await fetch(CONSULTATION_ENDPOINT, {
@@ -195,7 +187,7 @@ function Home() {
         body: JSON.stringify(payload),
       });
       const result = await response.json();
-      if (!response.ok || result.success === false) {
+      if (!response.ok || result.ok !== true || !result.id) {
         throw new Error(result.message || "상담 접수에 실패했습니다.");
       }
 
@@ -728,7 +720,7 @@ function Home() {
                 />
 
                 <span>
-                  상담 회신을 위해 입력한 성명, 업체명, 연락처, 이메일, 지역 및 문의 내용을 수집하고 이메일 전달 서비스(FormSubmit.co)를 통해 매치온에 전달하는 데 동의합니다.
+                  상담 회신 및 제안 검토를 위한 개인정보 수집·이용에 동의합니다. 필수 항목 미동의 시 접수가 제한되며, 보유기간은 접수일부터 90일(법령상 보존 필요 시 예외)로 제안합니다.  자세한 내용은 개인정보 처리 안내를 참조해 주세요.
                 </span>
 
               </label>
@@ -745,7 +737,7 @@ function Home() {
 
               {sent && (
                 <p className="success-message">
-                  상담 내용이 이메일로 전달되었습니다. 확인 후 연락드리겠습니다.
+                  상담이 접수되었습니다. 확인 후 연락드리겠습니다.
                 </p>
               )}
 
